@@ -10,4 +10,4 @@ Truck Bug Tracker is a bug tracker, created by maxmine2.
 Sorry, we have only Russian information. But don't worry, we're working on it!!
 
 
-### Speci
+#### Special thanks for [jl0pd](https://github.com/jl0pd)
